@@ -11,6 +11,14 @@ updates:
       prefix: "build(deps)"
     cooldown:
       default-days: 10
+  - package-ecosystem: "devcontainers"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "build(deps)"
+    cooldown:
+      default-days: 10
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
