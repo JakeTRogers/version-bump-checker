@@ -9,8 +9,6 @@ updates:
       - dependency-name: "devcontainers/base"
     commit-message:
       prefix: "build(deps)"
-    cooldown:
-      default-days: 10
   - package-ecosystem: "devcontainers"
     directory: "/"
     schedule:
